@@ -13,6 +13,10 @@ from src.pages.self_intoduction import SelfIntroduction
 from src.pages.Refer_friend import ReferFriend
 from src.pages.model_resume import ModelResume
 from src.pages.mock_interview_tips import MockInterviewTips
+from src.pages.Schedule_Test import ScheduleTest
+from src.pages.software_installation import SoftwareInstallation
+from src.pages.upload_test_papers import UploadTestPapers
+
 driver = webdriver.Chrome()
 
 def test_skillgun_main_tc():
@@ -174,3 +178,25 @@ def test_mock_tips_tc():
     a14.go_to_home_11_mt()
     time.sleep(3)
 
+def test_schedule_test_tc():
+    a15 = ScheduleTest(driver)
+    a15.schedule_test_mt()
+    time.sleep(3)
+    assert 'ScheduledDriveTests' in driver.current_url                        #testcase_17
+    driver.back()
+#
+def test_software_installation_tc():
+    a16 = SoftwareInstallation(driver)
+    a16.software_installation_mt()
+    time.sleep(3)
+    assert 'SoftwareInstallationHelp' in driver.current_url                   #testcase_18
+    driver.back()
+
+def test_upload_test_papers_tc():
+    a17 = UploadTestPapers(driver)
+    a17.upload_test_papers_mt()
+    time.sleep(3)
+    assert 'UploadCodingTestAnswerPapers' in driver.current_url               #testcase_19
+    driver.back()
+
+    
