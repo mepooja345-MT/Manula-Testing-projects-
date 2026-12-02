@@ -19,7 +19,7 @@ This repository contains my testing projects, including manual test cases, defec
 - File: Gmail_Manual_Testing.xlsx
 
 ### 3. E-Commerce Website Testing (OpenCart Demo)
-- Modules tested: Registration, Login, Profile Management, Search,cart
+- Modules tested: Registration, Login, Profile Management, Search, Cart
 - Test cases: 25, covering positive, negative and boundary scenarios
 - Defects found: 2, documented with severity, priority and steps to reproduce
 - File: opencart_Ecommerce_Testing.xlsx (includes a Defect Report sheet)
