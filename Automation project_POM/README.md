@@ -13,7 +13,7 @@ The project contains 19 test cases covering different functionalities of the app
 ## Project Structure
 
 ```text
-Automation project_POM/.
+Automation project_POM/
 │
 ├── src/
 │   └── pages/
