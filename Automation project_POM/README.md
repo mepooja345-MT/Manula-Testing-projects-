@@ -3,7 +3,7 @@
 ## Project Overview
 This project is an automation testing framework developed using Python and Selenium WebDriver, following the Page Object Model (POM) design pattern.
 
-The project contains 16 test cases covering different functionalities of the application.
+The project contains 19 test cases covering different functionalities of the application.
 
 ## Technologies Used
 - Python
@@ -40,7 +40,7 @@ Automation_project_POM/
 ```
 
 ## Test Cases
-Total Test Cases: 16
+Total Test Cases: 19
 
 ## Framework
 Page Object Model (POM)
