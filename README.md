@@ -19,7 +19,7 @@ This repository contains my testing projects, including manual test cases, defec
 - File: Gmail_Manual_Testing.xlsx
 
 ### 3. E-Commerce Website Testing (OpenCart Demo)
-- Modules tested: Registration, Login, Profile Management, Search
+- Modules tested: Registration, Login, Profile Management, Search,cart
 - Test cases: 25, covering positive, negative and boundary scenarios
 - Defects found: 2, documented with severity, priority and steps to reproduce
 - File: opencart_Ecommerce_Testing.xlsx (includes a Defect Report sheet)
@@ -32,7 +32,7 @@ Developed an automation testing project using Python and Selenium WebDriver, fol
 - **Framework:** Page Object Model (POM)
 - **Tools used:** Python, Selenium WebDriver, Pytest
 - **Test cases:** 19
-- **Project folder:** `Automation_project_POM/`
+- **Project folder:** `Automation project_POM/`
 
 ## Test Case Format
 
