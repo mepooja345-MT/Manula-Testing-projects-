@@ -24,11 +24,11 @@ def test_skillgun_main_tc():
 
     s = SkillGunMain(driver)
     time.sleep(2)
-    s.mobile_num('78******72')
+    s.mobile_num('**********')
     time.sleep(2)
-    s.email_id('pooja********@gmail.com')
+    s.email_id('*************@gmail.com')
     time.sleep(1)
-    s.pw('pooja*******')
+    s.pw('************')
     time.sleep(3)
     s.checkbox()
     time.sleep(7)  # enter captcha manually
