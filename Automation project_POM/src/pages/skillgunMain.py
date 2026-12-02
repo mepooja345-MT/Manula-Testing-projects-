@@ -15,13 +15,13 @@ class SkillGunMain(PageFactory):
 
 
      def mobile_num(self , mobile):
-         self.mobile.send_keys('7842364872')    # remember  self you are forgetting
+         self.mobile.send_keys('1234567890')    # remember  self you are forgetting
 
      def email_id(self , email):
-         self.email.send_keys("pooja09020112@gmail.com")
+         self.email.send_keys("sgmail@gmail.com")
 
      def pw(self ,password ):
-         self.password.send_keys("poojatechpwd")
+         self.password.send_keys("sg_pwd")
 
      def checkbox(self):
          self.cb.click()
