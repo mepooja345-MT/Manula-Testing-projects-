@@ -20,7 +20,7 @@ This repository contains my testing projects, including manual test cases, defec
 
 ### 3. E-Commerce Website Testing (OpenCart Demo)
 - Modules tested: Registration, Login, Profile Management, Search
-- Test cases: 21, covering positive, negative and boundary scenarios
+- Test cases: 25, covering positive, negative and boundary scenarios
 - Defects found: 2, documented with severity, priority and steps to reproduce
 - File: opencart_Ecommerce_Testing.xlsx (includes a Defect Report sheet)
 
