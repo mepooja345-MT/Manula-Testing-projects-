@@ -31,7 +31,7 @@ Developed an automation testing project using Python and Selenium WebDriver, fol
 
 - **Framework:** Page Object Model (POM)
 - **Tools used:** Python, Selenium WebDriver, Pytest
-- **Test cases:** 16
+- **Test cases:** 19
 - **Project folder:** `Automation_project_POM/`
 
 ## Test Case Format
