@@ -7,34 +7,25 @@ This repository contains my testing projects, including manual test cases, defec
 
 ## Projects
 
-### 1. Gmail – Manual Testing
+## Projects
 
-Tested Gmail's main email functionalities.
+### 1. SkillGun — Student Training & Placement Portal
+- Modules tested: 14 (Registration, Login, Refer a Friend, Placement Drive, Interview Schedule, Profile Settings, and more)
+- Test cases: 31, with positive and negative scenarios
+- Defects found: 1 (Refer a Friend: mobile number validation), with severity and priority
+- File: Skillgun_project.xlsx
 
-- **Modules tested:** Compose & Send, Scheduling, Inbox, Compose Window, Snooze
-- **Test cases:** 18, covering functional, negative, and boundary scenarios
-- **Highlights:** Recipient handling (To/CC/BCC), schedule and snooze time validation, and confirmation-dialog behaviour
-- **File:** `Gmail_Manual_Testing.xlsx`
+### 2. Gmail — Account Creation Testing
+- Tested: name validation, birth month and day field
+- Test cases: 9, using boundary value analysis on the day field
+- File: Gmail_Manual_Testing.xlsx
 
-### 2. E-Commerce Website – Manual Testing (OpenCart)
+### 3. E-Commerce Website Testing (OpenCart Demo)
+- Modules tested: Registration, Login, Profile Management, Search
+- Test cases: 21, covering positive, negative and boundary scenarios
+- Defects found: 2, documented with severity, priority and steps to reproduce
+- File: opencart_Ecommerce_Testing.xlsx (includes a Defect Report sheet)
 
-Tested the public demo website [demo.opencart.com](https://demo.opencart.com/), covering the main e-commerce user journey.
-
-- **Modules tested:** Registration, Profile Management, Search, Cart, Checkout & Payment
-- **Test cases:** 25, covering positive, negative, and boundary scenarios
-- **Defects found:** 2, documented with severity, priority, and steps to reproduce
-- **File:** `opencart_Ecommerce_Testing.xlsx`
-
-### 3. SkillGun – Student Training & Placement Portal (Manual Testing)
-
-Performed self-driven manual testing of the SkillGun portal, covering 14 modules.
-
-- **Modules tested:** Login, Profile Settings, Refer a Friend, Placement Drive, Interview Schedule, Attendance Report, and other portal modules
-- **Test cases:** 28, designed and executed in Excel, covering positive and negative scenarios
-- **Testing coverage:** Pre-conditions, post-conditions, and expected vs. actual results
-- **Highlights:** Validated login with invalid password and CAPTCHA combinations, password change, contact-detail updates, and resume upload
-- **Defects found:** 1 defect in the Refer a Friend module, documented with severity and priority
-- **File:** `Skillgun_project.xlsx`
 
 ### 4. Skillgun – Automation Testing (POM Framework)
 
