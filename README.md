@@ -7,8 +7,6 @@ This repository contains my testing projects, including manual test cases, defec
 
 ## Projects
 
-## Projects
-
 ### 1. SkillGun — Student Training & Placement Portal
 - Modules tested: 14 (Registration, Login, Refer a Friend, Placement Drive, Interview Schedule, Profile Settings, and more)
 - Test cases: 31, with positive and negative scenarios
